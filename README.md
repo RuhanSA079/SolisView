@@ -2,6 +2,11 @@
 
 A Python/Kivy touchscreen application for reading live Modbus RTU data from a **Solis S6 Pro (EH1P8K-L-PRO) 8 kW** hybrid inverter and displaying it on an 800×480 display — intended to run on a Raspberry Pi mounted near the inverter or remotely.
 
+--- 
+## Disclaimer
+
+I am not responsible for any damages caused directly or indirectly by using this software. Use it at your own risk. Connecting to inverter communication ports carries risk — always use an isolated RS-485 interface, and the appropiate Modbus registers.
+
 ---
 
 ## Features
@@ -128,7 +133,3 @@ To run automatically on boot, create a systemd service or add to `~/.bashrc`. Th
 - If your inverter model differs, the register offsets may be different — check your own Modbus map.
 
 ---
-
-## Disclaimer
-
-I am not responsible for any damages caused directly or indirectly by using this software. Use it at your own risk. Connecting to inverter communication ports carries risk — always use an isolated RS-485 interface, and the appropiate Modbus registers.
